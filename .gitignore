@@ -1,0 +1,13 @@
+# Backend (gerados pela compilação e pelos dados salvos)
+backend/out/
+backend/dados/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Sistema
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
